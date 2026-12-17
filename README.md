@@ -6,7 +6,7 @@ This manual covers the **98 skill folders in the packaged collection**. A skill 
 
 ## Install all 98 skills from one repository link
 
-You need Git, Python 3, and access to this **private** repository.
+You need Git and Python 3. No GitHub account is required to download this public repository.
 
 ### Paste into your coding agent
 
