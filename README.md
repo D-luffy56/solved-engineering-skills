@@ -2,6 +2,20 @@
 
 This manual covers the **98 skill folders in the packaged collection**. A skill is a set of instructions. Installing it does not install a solver, grant a license, or establish that its scripts run on your computer. The dependencies below identify the main tools; use the skill's own README, dependency files, and version notes for exact setup. No full cross-agent installation or solver matrix was tested for this manual.
 
+## Install all 98 skills from one repository link
+
+You need Git, Python 3, and access to this **private** repository. In a terminal, run these two commands from the root of the project where you want the skills:
+
+```sh
+git clone https://github.com/D-luffy56/solved-engineering-skills.git
+python solved-engineering-skills/install_skills.py --agent both
+```
+
+- Use `--agent codex` for [Codex](https://developers.openai.com/codex/skills), or `--agent claude` for [Claude Code](https://code.claude.com/docs/en/skills).
+- For another agent that supports [Agent Skills](https://agentskills.io/specification), use `--agent custom --skills-dir <project-relative-path>` with that agent’s documented project skill folder.
+- Append `--dry-run` to preview. If your Python command is `python3` or `py -3`, use that instead of `python`.
+- This copies skill folders and preserves upstream notices without overwriting existing skills. It does not install solver software or an MCP server, execute skill code, or change your agent’s settings. Follow the license notices before sharing or reusing imported material.
+
 ## Install and activate a skill
 
 1. **Choose one skill below.** Copy its full folder, not just `SKILL.md`. Keep its supporting scripts, references and assets beside it.
