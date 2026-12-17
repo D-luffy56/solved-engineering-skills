@@ -1,0 +1,4 @@
+interface:
+  display_name: "CAD to Mesh"
+  short_description: "Prepare and review Gmsh meshes for FEA and CFD"
+  default_prompt: "Use $cad-to-mesh to inspect my CAD, generate the right mesh candidate, and explain the remaining validation steps."
