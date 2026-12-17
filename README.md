@@ -4,7 +4,15 @@ This manual covers the **98 skill folders in the packaged collection**. A skill 
 
 ## Install all 98 skills from one repository link
 
-You need Git, Python 3, and access to this **private** repository. In a terminal, run these two commands from the root of the project where you want the skills:
+You need Git, Python 3, and access to this **private** repository.
+
+### Paste into your coding agent
+
+> Clone https://github.com/D-luffy56/solved-engineering-skills.git from `main`. Use its `install_skills.py` to install all 98 skills into my current project for the coding agent I’m using. Run with `--dry-run` first, then install if there are no conflicts. Don’t overwrite existing skills.
+
+### Install from a terminal
+
+Run these two commands from the root of the project where you want the skills:
 
 ```sh
 git clone https://github.com/D-luffy56/solved-engineering-skills.git
