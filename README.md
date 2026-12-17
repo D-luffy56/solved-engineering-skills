@@ -1,5 +1,7 @@
 # solveD Engineering Skills: Installation and Usage Manual
 
+> **Mixed-license collection for noncommercial learning and research.** The bundled CAE Agent Hub imports are subject to the [included noncommercial license](LICENSE-CAE-Agent-Hub); commercial use requires separate written permission unless a component has its own terms. The BaratiLab imports retain their [MIT license](LICENSE-BaratiLab). This full collection is not a single open-source release. For the separate 32-skill MIT edition, see [CAE Skills](https://github.com/D-luffy56/cae-skills).
+
 This manual covers the **98 skill folders in the packaged collection**. A skill is a set of instructions. Installing it does not install a solver, grant a license, or establish that its scripts run on your computer. The dependencies below identify the main tools; use the skill's own README, dependency files, and version notes for exact setup. No full cross-agent installation or solver matrix was tested for this manual.
 
 ## Install all 98 skills from one repository link
